@@ -1,7 +1,7 @@
 # Contributing
 
-Thank you for building for VOOL. Plugins are planned for VOOL 0.8, not released yet. Submissions are welcome
-now, so they can be reviewed against the 0.8 rules.
+Thank you for building for VOOL. Plugins need VOOL 0.8.0 or newer. Submissions are
+reviewed against the rules in [docs/authoring.md](docs/authoring.md).
 
 ## Add a plugin
 

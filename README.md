@@ -3,8 +3,8 @@
 Plugins add tools and services to VOOL from the Add-ons page. A skill teaches VOOL a task in writing. A plugin
 brings code or a service connection that VOOL can call.
 
-> Plugins are planned for VOOL 0.8, not released yet. This repository holds the reference template and the
-> rules 0.8 is built to. Details may still change before the release.
+> Plugins need VOOL 0.8.0 or newer (current release: [0.8.1-beta](https://github.com/Parad0x-Labs/vool/releases/latest)).
+> This repository holds the reference template and the rules plugins follow.
 
 ## What a plugin can be
 
@@ -71,8 +71,8 @@ To run a tool once in a throwaway VOOL profile, use `scripts/try.py`; see
 [the guide](docs/authoring.md#7-run-it-in-a-throwaway-vool).
 
 The check uses the manifest validator and package capture from a VOOL source checkout, so this repository
-keeps no second copy of those rules. It reads files only and runs no plugin code. The plugin system first
-ships in VOOL 0.8 (planned, not released yet), so the checkout must include it.
+keeps no second copy of those rules. It reads files only and runs no plugin code. The plugin system
+ships in VOOL 0.8.0 and later, so the checkout must be 0.8.0 or newer.
 
 ## Licence
 

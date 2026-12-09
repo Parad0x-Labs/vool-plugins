@@ -1,7 +1,7 @@
 # Notes for AI coding agents
 
 This repository holds VOOL plugins. Each top-level folder with a `.codex-plugin/plugin.json` is one plugin.
-Plugins are planned for VOOL 0.8, not released yet.
+Plugins need VOOL 0.8.0 or newer; the current release is 0.8.1-beta.
 
 ## Do
 
