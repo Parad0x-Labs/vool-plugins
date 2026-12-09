@@ -1,7 +1,6 @@
 # Writing a VOOL plugin
 
-> Plugins are planned for VOOL 0.8, not released yet. This guide describes the plugin system that 0.8 is built
-> to. Details may still change before the release.
+> Plugins need VOOL 0.8.0 or newer. This guide matches VOOL 0.8.1-beta.
 
 This guide takes you from an empty folder to a plugin that VOOL installs, reviews and runs. It is written for
 people and for AI coding agents. Every rule here is checked by VOOL itself. When this guide and VOOL disagree,
@@ -26,7 +25,7 @@ You need:
 
 - Python 3 for the check script and the examples.
 - A VOOL source checkout that includes the plugin system, for `scripts/check.py` and for installing your plugin
-  in a real VOOL. The plugin system first ships in VOOL 0.8 (planned, not released yet).
+  in a real VOOL. The plugin system ships in VOOL 0.8.0 and later.
 - Any language for your own tool code, as long as it runs as a program bundled in your folder.
 
 Pick the kind you need:
